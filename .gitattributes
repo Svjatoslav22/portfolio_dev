@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Never touch binary files (CRLF conversion corrupts PDFs)
+*.pdf binary
